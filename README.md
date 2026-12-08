@@ -4,8 +4,6 @@ Voice Desktop Navigator is a Windows app that opens programs, folders and websit
 
 This is an individual Human-Computer Interaction capstone project at the University of Nebraska at Omaha (Fall 2026). The design aims to always show what the app is doing, help you avoid and fix mistakes, and make voice commands easy to use.
 
-![Voice Navigator listening for the activation phrase](screenshots/01_startup_listening.png)
-
 ## What was built at each milestone
 
 ### Milestone 1: basic voice navigation (October 2026)
