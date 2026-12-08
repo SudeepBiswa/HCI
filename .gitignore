@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+final-submission/*.zip
+videos/*.mp4
+videos/*.mkv
+videos/*.mov

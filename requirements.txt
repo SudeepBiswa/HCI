@@ -1,4 +1,6 @@
-SpeechRecognition[audio]
+# Tested with Python 3.13 on Windows 11. PyAudio has no prebuilt wheel for newer
+# Python versions yet, so use Python 3.13 (see README > Troubleshooting).
+SpeechRecognition[audio]==3.17.0
 pyttsx3==2.98
 pystray==0.19.5
 Pillow==13.0.0
